@@ -6,15 +6,15 @@ Welcome to the PI-1920v-LI51N-G14 wiki!
 
 |                  URI                 |                   Action                  |                    Filters                    |                  IDs                 |
 |:------------------------------------:|:-----------------------------------------:|:---------------------------------------------:|:------------------------------------:|
-| GET/games/                           |        List game using the name           |                                               |                                      |
-| /GET/game/                           |          List game using the name         |                  name={name}                  |                                      |
-| /POST/groups/                        |          Creates a Local group            |     name={name} description={description}     |                                      |
-| /PUT/groups/{gid}/                   |           Updates Local plalist           |     name={name} description={description}     |                                      |
-| /GET/groups/                         |           List all saved groups           |                                               |                                      |
-| /GET/groups/{gid}                    | List a playlist using  the playlist's id  |                                               |          {pid} = playlist id         |
-| /POST/groups/(.*)/game/              |  Saves a game to a  specific group        |                   name={name}                 |          {pid} = playlist id         |
-| /DELETE/groups/(.*)/game/(.*)/       |   Deletes a game from  a specific group   |         artist={artist} track={track}         | {pid} = group id {pid} = game id     |
-
+| GET/groups/{gid}/tvshows | List of TV Shows in a group filtered by their average score | {min} < Average Score < {max} | {gid} = Group Id |
+| /GET/tvshows/ | List of popular TV Shows |||
+| /GET/tvshow | Search TV Show by name | {query}= TV Show's name  | |
+| /GET/groups | Get All Groups | | |
+| /GET/group/{gid} | Search Group by Id | | {gid} = Group Id |
+| /PUT/groups/{gid} | Updates a Local Group | {name}=name , {description}=description | {gid} = group id  |
+| /POST/groups/ | Creates a Local Group | {name}=name , {description}=description | |
+| /POST/groups/{gid}/tvshow | Saves a TV Show to a Local Group | {name}=name | {pid} = playlist id  |
+| /DELETE/groups/{gid}/tvshow/{pid}/ | Deletes a TV Show from  a specific group | | {gid} = group id , {pid} = TV Show Id in a Local Group | 
 
 
 
